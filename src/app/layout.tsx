@@ -7,7 +7,7 @@ import '@/ui-kit/kit.css';
 import '@/components/layout/kaisa-layout.css';
 import ThemeProvider from '@/components/layout/theme-provider';
 import GoogleAnalytics from '@/components/google-analytics';
-import GoogleAdsense from '@/components/google-adsense';
+// import GoogleAdsense from '@/components/google-adsense';
 import {LocaleProvider} from '@/i18n/locale-context';
 import {getSiteUrl, SITE_DESCRIPTION, SITE_NAME} from '@/config/site';
 
@@ -76,7 +76,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
       <head>
         <script id="kaisa-locale-init" dangerouslySetInnerHTML={{__html: LOCALE_BOOTSTRAP_SCRIPT}} />
         <script id="kaisa-init-8" dangerouslySetInnerHTML={{__html: "(function(){try{var t=document.cookie.split(';').map(function(c){return c.trim();}).find(function(c){return c.indexOf('kaisa-shared-theme=')===0;});document.documentElement.setAttribute('data-theme',t==='kaisa-shared-theme=dark'?'dark':'light');}catch(e){}})();"}} />
-        <GoogleAdsense />
+        {/* <GoogleAdsense /> */}
       </head>
       <body>
         <GoogleAnalytics />

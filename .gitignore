@@ -43,3 +43,9 @@ next-env.d.ts
 /public/pixellab-library/
 # temp hide for production builds (scripts/build-next.mjs)
 /.studio-build-exclude/
+
+# Claude Code (개인 지침)
+CLAUDE.md
+CLAUDE.local.md
+.claude/settings.local.json
+AGENTS.md
